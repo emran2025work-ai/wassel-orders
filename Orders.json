@@ -1,0 +1,170 @@
+[
+  {
+    "id": "W-1024",
+    "customer": "أحمد الحميري",
+    "amount": 12500,
+    "date": "2026-11-28",
+    "status": "new"
+  },
+  {
+    "id": "W-1023",
+    "customer": "سارة العلي",
+    "amount": 18900,
+    "date": "2026-11-28",
+    "status": "onway"
+  },
+  {
+    "id": "W-1022",
+    "customer": "محمد الشريف",
+    "amount": 8400,
+    "date": "2026-11-27",
+    "status": "delivered"
+  },
+  {
+    "id": "W-1021",
+    "customer": "فاطمة الزهراء",
+    "amount": 22300,
+    "date": "2026-11-27",
+    "status": "onway"
+  },
+  {
+    "id": "W-1020",
+    "customer": "علي المطري",
+    "amount": 6700,
+    "date": "2026-11-27",
+    "status": "new"
+  },
+  {
+    "id": "W-1019",
+    "customer": "نور الهدى",
+    "amount": 31200,
+    "date": "2026-11-26",
+    "status": "delivered"
+  },
+  {
+    "id": "W-1018",
+    "customer": "خالد العمري",
+    "amount": 15600,
+    "date": "2026-11-26",
+    "status": "onway"
+  },
+  {
+    "id": "W-1017",
+    "customer": "مريم القاضي",
+    "amount": 9800,
+    "date": "2026-11-26",
+    "status": "new"
+  },
+  {
+    "id": "W-1016",
+    "customer": "يوسف الحداد",
+    "amount": 27400,
+    "date": "2026-11-25",
+    "status": "delivered"
+  },
+  {
+    "id": "W-1015",
+    "customer": "أمل السقاف",
+    "amount": 7200,
+    "date": "2026-11-25",
+    "status": "onway"
+  },
+  {
+    "id": "W-1014",
+    "customer": "عبدالله النجار",
+    "amount": 19800,
+    "date": "2026-11-25",
+    "status": "new"
+  },
+  {
+    "id": "W-1013",
+    "customer": "هدى الشامي",
+    "amount": 11300,
+    "date": "2026-11-24",
+    "status": "delivered"
+  },
+  {
+    "id": "W-1012",
+    "customer": "طارق البعداني",
+    "amount": 38500,
+    "date": "2026-11-24",
+    "status": "onway"
+  },
+  {
+    "id": "W-1011",
+    "customer": "ريم الحاشدي",
+    "amount": 5600,
+    "date": "2026-11-24",
+    "status": "new"
+  },
+  {
+    "id": "W-1010",
+    "customer": "سامي الوجيه",
+    "amount": 14700,
+    "date": "2026-11-23",
+    "status": "delivered"
+  },
+  {
+    "id": "W-1009",
+    "customer": "ليلى الكبسي",
+    "amount": 8900,
+    "date": "2026-11-23",
+    "status": "onway"
+  },
+  {
+    "id": "W-1008",
+    "customer": "عمر الزبيري",
+    "amount": 26100,
+    "date": "2026-11-22",
+    "status": "new"
+  },
+  {
+    "id": "W-1007",
+    "customer": "زينب الحوثي",
+    "amount": 13400,
+    "date": "2026-11-22",
+    "status": "delivered"
+  },
+  {
+    "id": "W-1006",
+    "customer": "حمزة المخلافي",
+    "amount": 4500,
+    "date": "2026-11-21",
+    "status": "onway"
+  },
+  {
+    "id": "W-1005",
+    "customer": "شيماء العبسي",
+    "amount": 17500,
+    "date": "2026-11-21",
+    "status": "new"
+  },
+  {
+    "id": "W-1004",
+    "customer": "أنس الصبري",
+    "amount": 29800,
+    "date": "2026-11-20",
+    "status": "delivered"
+  },
+  {
+    "id": "W-1003",
+    "customer": "دنيا المتوكل",
+    "amount": 10200,
+    "date": "2026-11-20",
+    "status": "onway"
+  },
+  {
+    "id": "W-1002",
+    "customer": "بلال الحمادي",
+    "amount": 7800,
+    "date": "2026-11-20",
+    "status": "new"
+  },
+  {
+    "id": "W-1001",
+    "customer": "أروى الذماري",
+    "amount": 21600,
+    "date": "2026-11-20",
+    "status": "delivered"
+  }
+]

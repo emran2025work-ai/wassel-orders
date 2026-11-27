@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>وصّل | طلبات التوصيل</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <div class="wrap header-inner">
+    <div class="brand">
+      <div class="logo">و</div>
+      <div>
+        <h1 data-i18n="brand">وصّل</h1>
+        <p data-i18n="subtitle">طلبات التوصيل - صنعاء</p>
+      </div>
+    </div>
+    <div class="actions">
+      <button id="langBtn" class="icon-btn" title="Language / اللغة">ع / EN</button>
+      <button id="themeBtn" class="icon-btn" title="Dark / Light">🌙</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="count" id="count"></div>
+
+  <section class="controls">
+    <input id="search" type="search" data-i18n-placeholder="searchPlaceholder" placeholder="ابحث باسم الزبون..." autocomplete="off">
+    <select id="sort" aria-label="Sort">
+      <option value="date-desc" data-i18n="sortDateDesc">الأحدث أولاً</option>
+      <option value="date-asc" data-i18n="sortDateAsc">الأقدم أولاً</option>
+      <option value="amount-desc" data-i18n="sortAmountDesc">المبلغ: من الأعلى</option>
+      <option value="amount-asc" data-i18n="sortAmountAsc">المبلغ: من الأقل</option>
+    </select>
+  </section>
+
+  <div id="state-loading" class="loading" hidden>
+    <div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>
+    <p data-i18n="loading">جارٍ تحميل الطلبات...</p>
+  </div>
+
+  <div id="state-error" class="error-box" hidden>
+    <p data-i18n="errorText">تعذر تحميل الطلبات. تحقق من الاتصال وحاول مجدداً.</p>
+    <button id="retryBtn" class="btn" data-i18n="retry">إعادة المحاولة</button>
+  </div>
+
+  <div id="state-empty" class="empty-box" hidden>
+    <div class="empty-icon">🔍</div>
+    <p id="emptyText"></p>
+    <button id="clearBtn" class="btn ghost" data-i18n="clear">مسح البحث</button>
+  </div>
+
+  <!-- Desktop table -->
+  <div class="table-wrap" id="tableWrap" hidden>
+    <table>
+      <thead><tr>
+        <th data-i18n="colId">رقم الطلب</th>
+        <th data-i18n="colCustomer">اسم الزبون</th>
+        <th data-i18n="colAmount">المبلغ</th>
+        <th data-i18n="colDate">التاريخ</th>
+        <th data-i18n="colStatus">الحالة</th>
+      </tr></thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </div>
+
+  <!-- Mobile cards -->
+  <div class="cards" id="cards"></div>
+</main>
+
+<footer class="wrap footer">
+  <p><strong data-i18n="techTitle">القرار التقني:</strong> <span data-i18n="techText">HTML/CSS/JS خام بدون Framework لأنها صفحة عرض واحدة. البيانات في ملف JSON محلي يتم جلبه بـ fetch لمحاكاة API مع حالات تحميل وخطأ. النشر على GitHub Pages لأنه مجاني وسريع لصفحة ثابتة بدون خادم.</span></p>
+  <button id="simulateError" class="link-btn" data-i18n="simulateError">محاكاة خطأ (للتجربة)</button>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
