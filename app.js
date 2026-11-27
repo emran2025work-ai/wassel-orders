@@ -10,6 +10,7 @@ const $ = id => document.getElementById(id);
 const els = {search:$('search'),sort:$('sort'),tbody:$('tbody'),cards:$('cards'),tableWrap:$('tableWrap'),count:$('count')};
 
 function t(k){ return i18n[lang][k] || k; }
+function customerName(o){ return lang==='ar' ? o.customer : (o.customer_en || o.customer); }
 function statusLabel(s){ return s==='new'?t('new'):s==='onway'?t('onway'):t('delivered'); }
 function statusClass(s){ return s==='new'?'new':s==='onway'?'onway':'delivered'; }
 
@@ -39,7 +40,7 @@ function showState(name){
 function render(){
   const q = els.search.value.trim();
   let list = [...allOrders];
-  if(q) list = list.filter(o => o.customer.includes(q));
+  if(q) list = list.filter(o => customerName(o).toLowerCase().includes(q.toLowerCase()) || o.customer.includes(q) || (o.customer_en||'').toLowerCase().includes(q.toLowerCase()));
   const s = els.sort.value;
   if(s==='date-desc') list.sort((a,b)=> b.date.localeCompare(a.date));
   if(s==='date-asc') list.sort((a,b)=> a.date.localeCompare(b.date));
@@ -51,8 +52,8 @@ function render(){
     $('emptyText').textContent = `${t('noResults')} "${q}"`;
     showState('empty'); return;
   }
-  els.tbody.innerHTML = list.map(o=>`<tr><td><strong>${o.id}</strong></td><td>${o.customer}</td><td class="amount">${o.amount.toLocaleString('en-US')} ${t('currency')}</td><td>${o.date}</td><td><span class="badge ${statusClass(o.status)}">${statusLabel(o.status)}</span></td></tr>`).join('');
-  els.cards.innerHTML = list.map(o=>`<article class="card"><div class="card-top"><strong>${o.id}</strong><span class="badge ${statusClass(o.status)}">${statusLabel(o.status)}</span></div><div class="customer">${o.customer}</div><div class="amount">${o.amount.toLocaleString('en-US')} ${t('currency')}</div><div class="date">${o.date}</div></article>`).join('');
+  els.tbody.innerHTML = list.map(o=>`<tr><td><strong>${o.id}</strong></td><td>${customerName(o)}</td><td class="amount">${o.amount.toLocaleString('en-US')} ${t('currency')}</td><td>${o.date}</td><td><span class="badge ${statusClass(o.status)}">${statusLabel(o.status)}</span></td></tr>`).join('');
+  els.cards.innerHTML = list.map(o=>`<article class="card"><div class="card-top"><strong>${o.id}</strong><span class="badge ${statusClass(o.status)}">${statusLabel(o.status)}</span></div><div class="customer">${customerName(o)}</div><div class="amount">${o.amount.toLocaleString('en-US')} ${t('currency')}</div><div class="date">${o.date}</div></article>`).join('');
   showState('success');
 }
 

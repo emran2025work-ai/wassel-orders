@@ -2,6 +2,7 @@
   {
     "id": "W-1024",
     "customer": "أحمد الحميري",
+    "customer_en": "Ahmed Al-Himyari",
     "amount": 12500,
     "date": "2026-11-28",
     "status": "new"
@@ -9,6 +10,7 @@
   {
     "id": "W-1023",
     "customer": "سارة العلي",
+    "customer_en": "Sara Al-Ali",
     "amount": 18900,
     "date": "2026-11-28",
     "status": "onway"
@@ -16,6 +18,7 @@
   {
     "id": "W-1022",
     "customer": "محمد الشريف",
+    "customer_en": "Mohammed Al-Sharif",
     "amount": 8400,
     "date": "2026-11-27",
     "status": "delivered"
@@ -23,6 +26,7 @@
   {
     "id": "W-1021",
     "customer": "فاطمة الزهراء",
+    "customer_en": "Fatima Al-Zahra",
     "amount": 22300,
     "date": "2026-11-27",
     "status": "onway"
@@ -30,6 +34,7 @@
   {
     "id": "W-1020",
     "customer": "علي المطري",
+    "customer_en": "Ali Al-Matari",
     "amount": 6700,
     "date": "2026-11-27",
     "status": "new"
@@ -37,6 +42,7 @@
   {
     "id": "W-1019",
     "customer": "نور الهدى",
+    "customer_en": "Noor Al-Huda",
     "amount": 31200,
     "date": "2026-11-26",
     "status": "delivered"
@@ -44,6 +50,7 @@
   {
     "id": "W-1018",
     "customer": "خالد العمري",
+    "customer_en": "Khaled Al-Omari",
     "amount": 15600,
     "date": "2026-11-26",
     "status": "onway"
@@ -51,6 +58,7 @@
   {
     "id": "W-1017",
     "customer": "مريم القاضي",
+    "customer_en": "Maryam Al-Qadi",
     "amount": 9800,
     "date": "2026-11-26",
     "status": "new"
@@ -58,6 +66,7 @@
   {
     "id": "W-1016",
     "customer": "يوسف الحداد",
+    "customer_en": "Youssef Al-Haddad",
     "amount": 27400,
     "date": "2026-11-25",
     "status": "delivered"
@@ -65,6 +74,7 @@
   {
     "id": "W-1015",
     "customer": "أمل السقاف",
+    "customer_en": "Amal Al-Saqqaf",
     "amount": 7200,
     "date": "2026-11-25",
     "status": "onway"
@@ -72,6 +82,7 @@
   {
     "id": "W-1014",
     "customer": "عبدالله النجار",
+    "customer_en": "Abdullah Al-Najjar",
     "amount": 19800,
     "date": "2026-11-25",
     "status": "new"
@@ -79,6 +90,7 @@
   {
     "id": "W-1013",
     "customer": "هدى الشامي",
+    "customer_en": "Huda Al-Shami",
     "amount": 11300,
     "date": "2026-11-24",
     "status": "delivered"
@@ -86,6 +98,7 @@
   {
     "id": "W-1012",
     "customer": "طارق البعداني",
+    "customer_en": "Tariq Al-Baadani",
     "amount": 38500,
     "date": "2026-11-24",
     "status": "onway"
@@ -93,6 +106,7 @@
   {
     "id": "W-1011",
     "customer": "ريم الحاشدي",
+    "customer_en": "Reem Al-Hashidi",
     "amount": 5600,
     "date": "2026-11-24",
     "status": "new"
@@ -100,6 +114,7 @@
   {
     "id": "W-1010",
     "customer": "سامي الوجيه",
+    "customer_en": "Sami Al-Wajih",
     "amount": 14700,
     "date": "2026-11-23",
     "status": "delivered"
@@ -107,6 +122,7 @@
   {
     "id": "W-1009",
     "customer": "ليلى الكبسي",
+    "customer_en": "Layla Al-Kabsi",
     "amount": 8900,
     "date": "2026-11-23",
     "status": "onway"
@@ -114,6 +130,7 @@
   {
     "id": "W-1008",
     "customer": "عمر الزبيري",
+    "customer_en": "Omar Al-Zubairi",
     "amount": 26100,
     "date": "2026-11-22",
     "status": "new"
@@ -121,6 +138,7 @@
   {
     "id": "W-1007",
     "customer": "زينب الحوثي",
+    "customer_en": "Zainab Al-Houthi",
     "amount": 13400,
     "date": "2026-11-22",
     "status": "delivered"
@@ -128,6 +146,7 @@
   {
     "id": "W-1006",
     "customer": "حمزة المخلافي",
+    "customer_en": "Hamza Al-Mikhlafi",
     "amount": 4500,
     "date": "2026-11-21",
     "status": "onway"
@@ -135,6 +154,7 @@
   {
     "id": "W-1005",
     "customer": "شيماء العبسي",
+    "customer_en": "Shaima Al-Absi",
     "amount": 17500,
     "date": "2026-11-21",
     "status": "new"
@@ -142,6 +162,7 @@
   {
     "id": "W-1004",
     "customer": "أنس الصبري",
+    "customer_en": "Anas Al-Sabri",
     "amount": 29800,
     "date": "2026-11-20",
     "status": "delivered"
@@ -149,6 +170,7 @@
   {
     "id": "W-1003",
     "customer": "دنيا المتوكل",
+    "customer_en": "Dunia Al-Mutawakel",
     "amount": 10200,
     "date": "2026-11-20",
     "status": "onway"
@@ -156,6 +178,7 @@
   {
     "id": "W-1002",
     "customer": "بلال الحمادي",
+    "customer_en": "Bilal Al-Hammadi",
     "amount": 7800,
     "date": "2026-11-20",
     "status": "new"
@@ -163,6 +186,7 @@
   {
     "id": "W-1001",
     "customer": "أروى الذماري",
+    "customer_en": "Arwa Al-Dhamari",
     "amount": 21600,
     "date": "2026-11-20",
     "status": "delivered"
